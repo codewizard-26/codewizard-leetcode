@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3345-smallest-divisible-digit-product-i](https://github.com/codewizard-26/codewizard-leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/codewizard-26/codewizard-leetcode/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/codewizard-26/codewizard-leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/codewizard-26/codewizard-leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/codewizard-26/codewizard-leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/codewizard-26/codewizard-leetcode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3870-count-commas-in-range](https://github.com/codewizard-26/codewizard-leetcode/tree/master/3870-count-commas-in-range) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/codewizard-26/codewizard-leetcode/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/codewizard-26/codewizard-leetcode/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/codewizard-26/codewizard-leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/codewizard-26/codewizard-leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/codewizard-26/codewizard-leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3833-count-dominant-indices](https://github.com/codewizard-26/codewizard-leetcode/tree/master/3833-count-dominant-indices) |
 | [3842-toggle-light-bulbs](https://github.com/codewizard-26/codewizard-leetcode/tree/master/3842-toggle-light-bulbs) |
@@ -98,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2248-intersection-of-multiple-arrays](https://github.com/codewizard-26/codewizard-leetcode/tree/master/2248-intersection-of-multiple-arrays) |
 | [2578-split-with-minimum-sum](https://github.com/codewizard-26/codewizard-leetcode/tree/master/2578-split-with-minimum-sum) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/codewizard-26/codewizard-leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/codewizard-26/codewizard-leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/codewizard-26/codewizard-leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/codewizard-26/codewizard-leetcode/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## Heap (Priority Queue)
@@ -259,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0881-boats-to-save-people](https://github.com/codewizard-26/codewizard-leetcode/tree/master/0881-boats-to-save-people) |
 | [2578-split-with-minimum-sum](https://github.com/codewizard-26/codewizard-leetcode/tree/master/2578-split-with-minimum-sum) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/codewizard-26/codewizard-leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/codewizard-26/codewizard-leetcode/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Bracket Sequences
 |  |
