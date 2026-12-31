@@ -314,4 +314,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/codewizard-26/codewizard-leetcode/tree/master/0347-top-k-frequent-elements) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/codewizard-26/codewizard-leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
