@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/codewizard-26/codewizard-leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/codewizard-26/codewizard-leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1528-shuffle-string](https://github.com/codewizard-26/codewizard-leetcode/tree/master/1528-shuffle-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/codewizard-26/codewizard-leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/codewizard-26/codewizard-leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3114-latest-time-you-can-obtain-after-replacing-characters](https://github.com/codewizard-26/codewizard-leetcode/tree/master/3114-latest-time-you-can-obtain-after-replacing-characters) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/codewizard-26/codewizard-leetcode/tree/master/3541-find-most-frequent-vowel-and-consonant) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/codewizard-26/codewizard-leetcode/tree/master/0692-top-k-frequent-words) |
 | [0904-fruit-into-baskets](https://github.com/codewizard-26/codewizard-leetcode/tree/master/0904-fruit-into-baskets) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/codewizard-26/codewizard-leetcode/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
+| [1796-second-largest-digit-in-a-string](https://github.com/codewizard-26/codewizard-leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2248-intersection-of-multiple-arrays](https://github.com/codewizard-26/codewizard-leetcode/tree/master/2248-intersection-of-multiple-arrays) |
 | [2367-number-of-arithmetic-triplets](https://github.com/codewizard-26/codewizard-leetcode/tree/master/2367-number-of-arithmetic-triplets) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/codewizard-26/codewizard-leetcode/tree/master/2395-find-subarrays-with-equal-sum) |
